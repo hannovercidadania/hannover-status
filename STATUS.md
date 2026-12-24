@@ -1,15 +1,15 @@
 # Status dos sistemas
 
 **🟢 Todos os sistemas de pé.**
-Última verificação: 24/12/2026, 16:30:13 (Brasília).
+Última verificação: 24/12/2026, 20:42:23 (Brasília).
 
 | Sistema | Agora | Resposta | 24 h | 7 dias |
 |---|---|---|---|---|
-| CRM | 🟢 de pé | 200 · 2766 ms | 100.00% | 100.00% |
-| Site Hannover | 🟢 de pé | 200 · 172 ms | 100.00% | 100.00% |
-| Site Viena | 🟢 de pé | 200 · 476 ms | 100.00% | 100.00% |
-| Site German Citizenship | 🟢 de pé | 200 · 127 ms | 100.00% | 100.00% |
-| Site Werlang | 🟢 de pé | 200 · 195 ms | 100.00% | 100.00% |
+| CRM | 🟢 de pé | 200 · 2880 ms | 100.00% | 100.00% |
+| Site Hannover | 🟢 de pé | 200 · 280 ms | 100.00% | 100.00% |
+| Site Viena | 🟢 de pé | 200 · 635 ms | 100.00% | 100.00% |
+| Site German Citizenship | 🟢 de pé | 200 · 267 ms | 100.00% | 100.00% |
+| Site Werlang | 🟢 de pé | 200 · 419 ms | 100.00% | 100.00% |
 
 ## Peças do CRM na última medição
 
